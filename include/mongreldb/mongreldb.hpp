@@ -29,9 +29,9 @@ namespace mongreldb {
 // ── Version ──────────────────────────────────────────────────────────────
 
 inline constexpr int kVersionMajor = 0;
-inline constexpr int kVersionMinor = 71;
-inline constexpr int kVersionPatch = 1;
-inline constexpr const char *kVersion = "0.71.1";
+inline constexpr int kVersionMinor = 72;
+inline constexpr int kVersionPatch = 0;
+inline constexpr const char *kVersion = "0.72.0";
 
 inline constexpr const char *kDefaultUrl = "http://127.0.0.1:8453";
 
